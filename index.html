@@ -3,191 +3,503 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portfolio of Niruta Neupane, a Geomatics Engineer specializing in geospatial data science, WebGIS, and spatial data engineering.">
-    <title>Niruta Neupane | Geomatics Engineer</title>
+    <meta name="description" content="Portfolio of Niruta Neupane, Mapping Department Lead at Gallimaps and a geomatics engineer working across open mapping, WebGIS, spatial data, UAVs, and community training.">
+    <meta name="theme-color" content="#7a3150">
+    <title>Niruta Neupane | Geomatics Engineer & Mapping Lead</title>
+    <link rel="icon" href="data:,">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
   </head>
   <body>
     <header class="site-header" data-header>
-      <a class="brand" href="#home" aria-label="Niruta Neupane home">Niruta</a>
-      <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Niruta Neupane home">NN<span>.</span></a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false" data-menu-button>
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+      <nav class="nav" aria-label="Primary navigation" data-nav>
         <a href="#about">About</a>
-        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
-        <a href="#highlights">Highlights</a>
+        <a href="#journal">Field notes</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="header-action" href="assets/Niruta_Neupane_CV.docx" download>Download CV</a>
+      <a class="header-action" href="assets/Niruta_Neupane_CV.pdf" download="Niruta_Neupane_CV.pdf">
+        <span>CV</span><i data-lucide="arrow-down-to-line" aria-hidden="true"></i>
+      </a>
     </header>
 
     <main id="home">
-      <section class="hero" aria-labelledby="hero-title">
+      <section class="hero story-map-hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">Geomatics Engineer | Spatial Data | WebGIS</p>
-          <h1 id="hero-title">Niruta Neupane</h1>
-          <p class="hero-lede">
-            I build geospatial systems that turn maps, imagery, and open data into decisions people can use.
-          </p>
-          <div class="hero-actions" aria-label="Hero actions">
-            <a class="button primary" href="#projects">View projects</a>
-            <a class="button secondary" href="mailto:nirutaneupane055@gmail.com">Contact me</a>
+          <h1 id="hero-title">Niruta<br>Neupane</h1>
+          <p class="hero-lede">A journey through open mapping, geospatial systems, UAV fieldwork, and community-led spatial data.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#projects">Explore projects <i data-lucide="arrow-down-right" aria-hidden="true"></i></a>
+            <a class="button button-quiet" href="mailto:nirrworks@gmail.com">Start a conversation</a>
           </div>
         </div>
+        <div class="map-panel" aria-label="Story map highlights">
+          <div class="map-photo">
+            <img src="assets/niruta-portrait.jpg" alt="Niruta Neupane outdoors" fetchpriority="high">
+          </div>
+          <div class="route-line" aria-hidden="true"></div>
+          <article class="map-stop stop-one">
+            <span>01</span>
+            <strong>Field data</strong>
+            <p>UAV, LiDAR, survey, Mapillary</p>
+          </article>
+          <article class="map-stop stop-two">
+            <span>02</span>
+            <strong>Spatial systems</strong>
+            <p>PostGIS, WebGIS, routing, OSMSG</p>
+          </article>
+          <article class="map-stop stop-three">
+            <span>03</span>
+            <strong>Open impact</strong>
+            <p>OSM, training, climate resilience</p>
+          </article>
+        </div>
+        <p class="hero-location"><i data-lucide="map-pin" aria-hidden="true"></i> Nepal · mapping beyond borders</p>
+      </section>
 
-        <div class="portrait-stage" aria-label="Animated portrait of Niruta welcoming visitors">
-          <div class="map-rings" aria-hidden="true"></div>
-          <figure class="portrait-card">
-            <img src="assets/niruta-portrait.jpg" alt="Niruta Neupane smiling outdoors" class="portrait-image">
-            <figcaption class="welcome-bubble">Welcome to my portfolio</figcaption>
-          </figure>
-          <div class="floating-tag tag-one">GeoAI</div>
-          <div class="floating-tag tag-two">OSM</div>
-          <div class="floating-tag tag-three">WebGIS</div>
+      <section id="about" class="about-section band" aria-labelledby="about-title">
+        <div class="section-label">
+          <span>01</span>
+          <p>About</p>
+        </div>
+        <div class="about-heading">
+          <h2 id="about-title">Maps are how I make complex places understandable.</h2>
+        </div>
+        <div class="about-copy">
+          <p>I am a geomatics engineer working at the intersection of spatial data, community knowledge, and practical technology. My work moves between database architecture, WebGIS, OpenStreetMap, UAV imagery, LiDAR, remote sensing, and the people who use those systems.</p>
+          <p>Today I lead the mapping department at <strong>Gallimaps</strong>, contribute to open geospatial infrastructure with <strong>OSGeo Nepal</strong>, and continue growing a global community of open mappers through training and mentorship.</p>
         </div>
       </section>
 
-      <section id="about" class="intro-section" aria-labelledby="about-title">
-        <div>
-          <p class="section-kicker">About Me</p>
-          <h2 id="about-title">Mapping complex places into clear stories.</h2>
+      <section class="role-band" aria-label="Current roles">
+        <article>
+          <span>Leading</span>
+          <h3>Mapping Department Lead</h3>
+          <p>Gallimaps</p>
+        </article>
+        <article>
+          <span>Building</span>
+          <h3>Database & Backend Designer</h3>
+          <p><a href="https://osmsg.osgeonepal.org/" target="_blank" rel="noreferrer">OSMSG</a> · OSGeo Nepal, part-time</p>
+        </article>
+        <article>
+          <span>Connecting</span>
+          <h3>Global Open Mapping Guru</h3>
+          <p>Open mapping community</p>
+        </article>
+        <article>
+          <span>In the field</span>
+          <h3>Drone Pilot & GIS Analyst</h3>
+          <p>FAO Nepal · volunteer support</p>
+        </article>
+      </section>
+
+      <section id="experience" class="experience-section band" aria-labelledby="experience-title">
+        <div class="section-label">
+          <span>02</span>
+          <p>Experience</p>
         </div>
-        <div class="intro-copy">
-          <p>
-            I am a Geomatics Engineer from Nepal focused on geospatial data science, WebGIS, spatial data engineering, and remote sensing. My work spans large OpenStreetMap datasets, UAV imagery, LiDAR, Google Earth Engine, and spatial analytics for urban mapping and environmental insight.
-          </p>
-          <p>
-            I enjoy projects where strong technical systems meet human context: humanitarian mapping, inclusive geospatial communities, smarter routing, infrastructure planning, and data-driven environmental work.
-          </p>
+        <div class="experience-intro">
+          <h2 id="experience-title">Systems, teams, and maps built for real use.</h2>
+          <p>From city navigation to humanitarian datasets, I work across the full geospatial chain: collection, quality, storage, analysis, delivery, and training.</p>
+        </div>
+        <div class="experience-list">
+          <article class="experience-item">
+            <div><time>Present</time><span>Gallimaps</span></div>
+            <h3>Mapping Department Lead</h3>
+            <p>Leading mapping operations, spatial data quality, geospatial workflows, and the team behind reliable local navigation data.</p>
+          </article>
+          <article class="experience-item">
+            <div><time>2026 — Present</time><span>OSGeo Nepal</span></div>
+            <h3>Database & Backend Designer, OSMSG</h3>
+            <p>Designing database and backend architecture for <a href="https://osmsg.osgeonepal.org/" target="_blank" rel="noreferrer">OSMSG</a>, an open-source platform that processes and analyzes large OpenStreetMap datasets.</p>
+          </article>
+          <article class="experience-item">
+            <div><time>2025 — March 2026</time><span>Galli Express</span></div>
+            <h3>Geomatics Engineer</h3>
+            <p>Managing spatial databases and pipelines, maintaining WebGIS products, and supporting imagery-based urban mapping.</p>
+          </article>
+          <article class="experience-item">
+            <div><time>Ongoing</time><span>FAO Nepal</span></div>
+            <h3>Drone Pilot, GIS Analyst & Volunteer</h3>
+            <p>Contributing UAV and GIS support when needed, including field workflows connected to disaster response and resilience.</p>
+          </article>
+          <article class="experience-item">
+            <div><time>2022 — Present</time><span>Open mapping community</span></div>
+            <h3>Global Open Mapping Guru</h3>
+            <p>Training new mappers, mentoring community leaders, and improving open geospatial data for humanitarian and climate-resilience work.</p>
+          </article>
         </div>
       </section>
 
-      <section id="work" class="timeline-section" aria-labelledby="work-title">
-        <p class="section-kicker">Experience</p>
-        <h2 id="work-title">Where I am building right now</h2>
-        <div class="timeline">
-          <article class="timeline-item">
-            <span class="date">Feb 2026 - Present</span>
-            <h3>Database & Backend Designer</h3>
-            <p class="meta">OSMSG Project, OSGeo Nepal</p>
-            <p>Designing scalable geospatial data pipelines and processing large OpenStreetMap datasets for spatial analytics.</p>
-          </article>
-          <article class="timeline-item">
-            <span class="date">Mar 2025 - Present</span>
-            <h3>Geospatial Analyst</h3>
-            <p class="meta">Galli Express Pvt. Ltd., Kathmandu</p>
-            <p>Managing geospatial databases and data pipelines, maintaining WebGIS platforms, and supporting UAV imagery analysis for urban mapping.</p>
-          </article>
-          <article class="timeline-item">
-            <span class="date">Mar 2024 - Mar 2025</span>
-            <h3>GIS Intern</h3>
-            <p class="meta">Project 22-05 Laboratory, Kathmandu University</p>
-            <p>Contributed to WebGIS layouts, thematic mapping, UAV survey planning, image analysis, and workflows in GEE and QGIS.</p>
-          </article>
-          <article class="timeline-item">
-            <span class="date">Nov 2022 - Present</span>
-            <h3>Open Mapping Guru</h3>
-            <p class="meta">Humanitarian OpenStreetMap</p>
-            <p>Mentoring new mappers, facilitating OSM training, and leading quality assurance for humanitarian mapping campaigns.</p>
-          </article>
-        </div>
+      <section class="impact-band" aria-label="Selected impact">
+        <div><strong>102+</strong><span>hours of grant-supported mapping and validation</span></div>
+        <div><strong>2×</strong><span>hackathon runner-up</span></div>
+        <div><strong>Global</strong><span>open mapping community contributor</span></div>
+        <div><strong>Field → web</strong><span>UAV, LiDAR, OSM, databases, and WebGIS</span></div>
       </section>
 
-      <section id="projects" class="projects-section" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <p class="section-kicker">Selected Projects</p>
-          <h2 id="projects-title">Geospatial work with field impact</h2>
+      <section id="projects" class="projects-section band" aria-labelledby="projects-title">
+        <div class="section-label">
+          <span>03</span>
+          <p>Projects</p>
+        </div>
+        <div class="projects-intro">
+          <h2 id="projects-title">Technical work shaped by field reality.</h2>
+          <p>Selected geospatial projects from my CV, connecting environmental risk, point clouds, routing, open data, and production mapping systems.</p>
         </div>
         <div class="project-grid">
-          <article class="project-card featured">
-            <p class="year">2025</p>
-            <h3>Above Ground Biomass and Carbon Stock Estimation</h3>
-            <p>Processed mobile and airborne LiDAR point clouds, applied allometric models, and visualized forest carbon stock for a subtropical forest study in Nepal.</p>
+          <article class="project-card project-featured">
+            <span>Google Earth Engine · FAO datasets</span>
+            <h3>Agricultural heatwave risk assessment</h3>
+            <p>Built a national cropland heat-risk workflow using MODIS LST, NDVI, evapotranspiration, Sentinel-1 moisture stress, ESA WorldCover, and FAO WaPOR AETI outputs for observed 2025 risk and a trend-based 2026 heat-hazard scenario.</p>
           </article>
           <article class="project-card">
-            <p class="year">2025</p>
-            <h3>Smart Routing and Navigation Web Application</h3>
-            <p>Built a web routing solution using pathfinding algorithms and multiple data sources for enhanced navigation.</p>
+            <span>LiDAR · Carbon stock</span>
+            <h3>Above-ground biomass estimation</h3>
+            <p>Processed mobile and airborne LiDAR point clouds, applied allometric models, and visualized forest biomass and carbon stock for subtropical forest analysis.</p>
           </article>
           <article class="project-card">
-            <p class="year">2024</p>
-            <h3>Interactive Utility Web Map</h3>
-            <p>Created interactive layers, attribute popups, transformer suitability analysis, and color-blind-friendly visualization for Dhulikhel.</p>
+            <span>Backend · OpenStreetMap</span>
+            <h3>OSMSG data platform</h3>
+            <p>Designed database and backend workflows for <a href="https://osmsg.osgeonepal.org/" target="_blank" rel="noreferrer">OSMSG</a>, processing large OSM datasets and supporting repeatable geospatial analysis through OSGeo Nepal.</p>
           </article>
           <article class="project-card">
-            <p class="year">2024</p>
-            <h3>Road Accident Hotspot WebGIS Platform</h3>
-            <p>Designed dynamic map layers with real-time weather, earthquake data, amenities, and spatial analysis tools.</p>
+            <span>Routing · Web app</span>
+            <h3>Smart navigation system</h3>
+            <p>Explored practical routing, interactive map interfaces, and multi-source navigation workflows for clearer local movement and decision-making.</p>
           </article>
           <article class="project-card">
-            <p class="year">2024</p>
-            <h3>Green Spaces and Air Quality</h3>
-            <p>Used Sentinel data and Google Earth Engine to analyze NDVI and pollutant patterns for a Kathmandu story map.</p>
+            <span>Leaflet · GeoJSON</span>
+            <h3>Interactive WebGIS maps</h3>
+            <p>Created dynamic map layers using open data, weather, earthquake information, amenities, and spatial storytelling for better public-facing geospatial communication.</p>
           </article>
           <article class="project-card">
-            <p class="year">2023</p>
-            <h3>Dumpsite Suitability Analysis</h3>
-            <p>Performed GIS-based MCDA using slope, settlements, waterlines, roads, and protected areas to identify suitable landfill sites.</p>
+            <span>Hackathon · Utility mapping</span>
+            <h3>Dhulikhel utility web map</h3>
+            <p>Mapped utility services with layer controls, attribute popups, accessible styling, and infrastructure suitability analysis for the 28 Kilo area.</p>
           </article>
         </div>
       </section>
 
-      <section id="highlights" class="highlights-section" aria-labelledby="highlights-title">
-        <p class="section-kicker">Highlights</p>
-        <h2 id="highlights-title">Awards, community, and learning</h2>
-        <div class="highlight-columns">
-          <div>
-            <h3>Achievements</h3>
-            <ul class="clean-list">
-              <li>Poster Presenter, State of the Map Asia 2025</li>
-              <li>Climate and Disaster Ready Fellowship, Open Mapping Hub Asia Pacific 2025</li>
-              <li>OSM Grant Supporting Women Leaders, Youth Innovation Lab 2024</li>
-              <li>First Runner-Up, Utility Web Mapping Hackathon 2024</li>
-              <li>MoU Scholarship Holder, Kathmandu University and LMTC 2020</li>
-            </ul>
+      <section id="journal" class="journal-section" aria-labelledby="journal-title">
+        <header class="journal-header band">
+          <div class="section-label section-label-light">
+            <span>04</span>
+            <p>Field notes</p>
           </div>
           <div>
-            <h3>Leadership</h3>
-            <ul class="clean-list">
-              <li>Geospatial Lead, IT Meet 2024</li>
-              <li>OSM Trainer for Nepgeom and ILIKA event, KU 2025</li>
-              <li>NepGeom Organizer 2024</li>
-              <li>Geofest Organizer, Women in Geospatial Nepal 2024</li>
-              <li>Geomatics Engineering Society Executive Member 2022-2023</li>
-            </ul>
+            <h2 id="journal-title">Projects, places, and people behind the work.</h2>
+            <p>A visual record of the systems I have built, communities I have learned from, and knowledge I have shared.</p>
           </div>
-          <div>
-            <h3>Toolbox</h3>
-            <ul class="skill-cloud" aria-label="Technical skills">
-              <li>Python</li>
-              <li>Django</li>
-              <li>JavaScript</li>
-              <li>QGIS</li>
-              <li>Google Earth Engine</li>
-              <li>Remote Sensing</li>
-              <li>Cartography</li>
-              <li>Spatial Analysis</li>
-              <li>Data Visualization</li>
-            </ul>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Filter field notes">
+          <button class="filter-button is-active" type="button" data-filter="all">All <span>21</span></button>
+          <button class="filter-button" type="button" data-filter="project">Projects</button>
+          <button class="filter-button" type="button" data-filter="community">Community</button>
+          <button class="filter-button" type="button" data-filter="field">Field & research</button>
+          <button class="filter-button" type="button" data-filter="learning">Learning</button>
+        </div>
+
+        <div class="story-list" data-story-list>
+          <article class="story story-featured" data-category="field learning" data-gallery="assets/21/1780503420858.jpg|assets/21/1780503421070.jpg|assets/21/1780503415451.jpg|assets/21/1780503415497.jpg|assets/21/1780503414984.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from drone-based disaster assessment training">
+              <img src="assets/21/1780503420858.jpg" alt="Niruta learning to operate a DJI drone controller during field training" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 5</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>May 2026</time><span>UAV · Disaster response</span></div>
+              <h3>Drone-based damage and needs assessment</h3>
+              <p>Three intensive days working with DJI Matrice 350 RTK platforms, P1 and L2 sensors, and the DJI Air 3S. The training connected flight operations and geospatial data collection directly to faster, better-informed disaster response.</p>
+              <p class="story-credit">With FAO Nepal and Geosat Solutions Inc.</p>
+            </div>
+          </article>
+
+          <article class="story" data-category="community field" data-gallery="assets/20/1774029903356.jpg|assets/20/1774029903343.jpg|assets/20/1774029904191.jpg|assets/20/1774029899732.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from Mapillary training">
+              <img src="assets/20/1774029903356.jpg" alt="Niruta facilitating a Mapillary training at Far Western University" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 4</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>March 2026</time><span>Training · Mapillary</span></div>
+              <h3>Map, snap, repeat at Far Western University</h3>
+              <p>Facilitated a two-day Mapillary training with YouthMappers FWU under Women in Open Mapping: Asia Navigators. Students moved from learning the platform to creating meaningful street-level data and stepping into the open mapping community.</p>
+            </div>
+          </article>
+
+          <article class="story" data-category="field learning" data-gallery="assets/19/1770878522999.jpg|assets/19/1770878523170.jpg|assets/19/1770878523012.jpg|assets/19/1770878522129.jpg|assets/19/1770878522835.jpg|assets/19/1770878522801.jpg|assets/19/1770878524124.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from CIPA Nepal Heritage School">
+              <img src="assets/19/1770878522999.jpg" alt="Niruta presenting with Team Machhapuchhre at CIPA Nepal Heritage School" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 7</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>January 2026</time><span>3D surveying · Heritage</span></div>
+              <h3>Documenting heritage in three dimensions</h3>
+              <p>At CIPA Nepal Heritage School in Pokhara, I followed the complete heritage-documentation workflow using TLS and SLAM LiDAR, UAVs, DSLR photogrammetry, FARO Scene, Agisoft Metashape, and CloudCompare. The scholarship experience strengthened both my technical practice and my commitment to preserving Nepal’s cultural heritage.</p>
+            </div>
+          </article>
+
+          <article class="story story-wide" data-category="community" data-gallery="assets/18/1761653249828.jpg|assets/18/1761653239273.jpg|assets/18/1761653242638.jpg|assets/18/1761653242892.jpg|assets/18/1761653244012.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from State of the Map 2025">
+              <img src="assets/18/1761653249828.jpg" alt="Niruta at State of the Map 2025 in Manila" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 5</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>October 2025</time><span>Global community · Poster</span></div>
+              <h3>State of the Map 2025, Manila</h3>
+              <p>Joined the global OpenStreetMap community to exchange ideas, host sessions, present my poster, and celebrate HOT’s fifteenth anniversary. It was a vivid reminder that open mapping is powered as much by relationships as it is by data.</p>
+            </div>
+          </article>
+
+          <article class="story story-compact" data-category="learning" data-gallery="assets/17/1752939087435.jpg">
+            <button class="story-media certificate-media" type="button" data-open-gallery aria-label="Open deep learning certificate">
+              <img src="assets/17/1752939087435.jpg" alt="DataCamp Introduction to Deep Learning in Python certificate" loading="lazy">
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>July 2025</time><span>GeoAI · Python</span></div>
+              <h3>Deep learning foundations</h3>
+              <p>Studied neural networks, activation functions, and backpropagation to extend machine-learning thinking into spatial pattern recognition and image-based geospatial analysis.</p>
+            </div>
+          </article>
+
+          <article class="story story-compact" data-category="learning" data-gallery="assets/16/1746087363662.jpg">
+            <button class="story-media certificate-media" type="button" data-open-gallery aria-label="Open Intermediate Python certificate">
+              <img src="assets/16/1746087363662.jpg" alt="DataCamp Intermediate Python certificate" loading="lazy">
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>May 2025</time><span>Python · Data</span></div>
+              <h3>Intermediate Python</h3>
+              <p>Strengthened core Python fluency for more complex data processing, automation, and geospatial development work.</p>
+            </div>
+          </article>
+
+          <article class="story" data-category="community" data-gallery="assets/15/1746087084852.jpg|assets/15/1746087083332.jpg|assets/15/1746087079094.jpg|assets/15/1746087079764.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from Mapping KU training">
+              <img src="assets/15/1746087084852.jpg" alt="Niruta leading an OpenStreetMap training session at Kathmandu University" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 4</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>2025</time><span>OpenStreetMap · Training</span></div>
+              <h3>Leading Mapping KU</h3>
+              <p>Led an OpenStreetMap session during an ILIKA and GES collaboration, followed by hands-on community mapping. The event translated curiosity into practical contributions to open geospatial data.</p>
+            </div>
+          </article>
+
+          <article class="story link-story" data-category="project">
+            <div class="link-visual" aria-hidden="true"><span>01</span><i data-lucide="route"></i></div>
+            <div class="story-copy">
+              <div class="story-meta"><time>2025</time><span>Web app · Routing</span></div>
+              <h3>Transforming navigation through innovation</h3>
+              <p>A smart-routing web application exploring how pathfinding, multiple data sources, and thoughtful map interfaces can create a clearer navigation experience.</p>
+              <a class="text-link" href="https://www.linkedin.com/pulse/transforming-navigation-innovation-niruta-neupane-imgtf/" target="_blank" rel="noreferrer">Read the project story <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="story story-compact" data-category="community learning" data-gallery="assets/14/1742831470409.jpg">
+            <button class="story-media certificate-media" type="button" data-open-gallery aria-label="Open Mapping Guru fellowship certificate">
+              <img src="assets/14/1742831470409.jpg" alt="Open Mapping Guru 2024 Fellowship certificate" loading="lazy">
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>2024</time><span>Fellowship · Climate resilience</span></div>
+              <h3>Open Mapping Guru Fellowship</h3>
+              <p>Completed the 2024 fellowship by mapping critical features for climate resilience, disaster preparedness, and sustainable development across the Asia-Pacific region.</p>
+            </div>
+          </article>
+
+          <article class="story" data-category="field learning" data-gallery="assets/12/1734604949036.jpg|assets/12/1734604952028.jpg|assets/12/1734604951870.jpg|assets/12/1734604943955.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from survey practical training">
+              <img src="assets/12/1734604949036.jpg" alt="Students working with survey equipment during the New Colombo Plan program" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 4</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>December 2024</time><span>Surveying · LiDAR</span></div>
+              <h3>New Colombo Plan survey practical</h3>
+              <p>Worked with Topcon survey-processing software and LiDAR technology through a collaborative program involving Kathmandu University, LMTC, and the University of Southern Queensland.</p>
+            </div>
+          </article>
+
+          <article class="story" data-category="community" data-gallery="assets/11/1734002934923.jpg|assets/11/1734002925996.jpg|assets/11/1734002929949.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from GeoFest 2024">
+              <img src="assets/11/1734002934923.jpg" alt="Niruta at GeoFest 2024 with Women in Geospatial Nepal" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 3</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>December 2024</time><span>Women in geospatial · GeoFest</span></div>
+              <h3>Building community at GeoFest</h3>
+              <p>Helped bring together a team around geospatial innovation, climate action, digital governance, sustainable cities, and disaster-risk reduction through Women in Geospatial Nepal.</p>
+            </div>
+          </article>
+
+          <article class="story link-story" data-category="project">
+            <div class="link-visual link-visual-map" aria-hidden="true"><span>02</span><i data-lucide="map"></i></div>
+            <div class="story-copy">
+              <div class="story-meta"><time>2024</time><span>Leaflet · GeoJSON · Open data</span></div>
+              <h3>Crafting interactive WebGIS maps</h3>
+              <p>An exploration of dynamic layers, real-time weather and earthquake data, nearby amenities, and interactive spatial storytelling with Leaflet and GeoJSON.</p>
+              <a class="text-link" href="https://www.linkedin.com/pulse/crafting-interactive-maps-my-journey-leafletjs-geojson-niruta-neupane-glmpf/" target="_blank" rel="noreferrer">Read the article <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="story" data-category="project" data-gallery="assets/9/1726976354086.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open traverse computation tool screenshot">
+              <img src="assets/9/1726976354086.jpg" alt="Traverse computation web tool interface" loading="lazy">
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>September 2024</time><span>Surveying · Web tool</span></div>
+              <h3>Traverse computation without the spreadsheet</h3>
+              <p>Built a lightweight HTML, CSS, and JavaScript tool that turns field observations into traverse computations, closing error, and linear accuracy without a complex workbook.</p>
+              <a class="text-link" href="https://lnkd.in/d54Dk-sb" target="_blank" rel="noreferrer">Open the tool <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="story story-compact" data-category="learning" data-gallery="assets/8/1724869114047.jpg">
+            <button class="story-media certificate-media" type="button" data-open-gallery aria-label="Open ICIMOD training certificate">
+              <img src="assets/8/1724869114047.jpg" alt="ICIMOD Empowering Women in Geospatial Information Technology certificate" loading="lazy">
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>July 2024</time><span>Remote sensing · Air quality</span></div>
+              <h3>Earth observation for environmental monitoring</h3>
+              <p>Explored GIS, remote sensing, image analysis, spectral indices, and the use of Earth observation data to monitor air quality.</p>
+            </div>
+          </article>
+
+          <article class="story story-compact" data-category="community" data-gallery="assets/7/1724868732560.jpg|assets/7/1724868732357.jpg">
+            <button class="story-media certificate-media" type="button" data-open-gallery aria-label="Open OSM Women Leaders grant certificate">
+              <img src="assets/7/1724868732560.jpg" alt="OSM Grant Supporting Women Leaders in OpenStreetMap certificate" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 2</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>2024</time><span>Grant · Women leaders</span></div>
+              <h3>102 hours mapping vulnerable communities</h3>
+              <p>Received Youth Innovation Lab’s OSM Grant Supporting Women Leaders and contributed 102 hours mapping and validating buildings, roads, rivers, open spaces, and other essential infrastructure in at-risk areas of Nepal.</p>
+            </div>
+          </article>
+
+          <article class="story" data-category="project" data-gallery="assets/6/1724867905967.jpg|assets/6/1724867915593.jpg|assets/6/1724867904668.jpg|assets/6/1724867904678.jpg|assets/6/1724867904266.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open Utility Web Map project images">
+              <img src="assets/6/1724867905967.jpg" alt="Interactive utility web map of 28 Kilo, Dhulikhel" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 5</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>2024</time><span>Hackathon · WebGIS</span></div>
+              <h3>Utility Web Map for Dhulikhel</h3>
+              <p>Team Analytica placed second with an accessible utility map for the 28 Kilo area. I helped build interactive layers and popups, identify infrastructure gaps, and develop a suitability view for transformer malfunction planning.</p>
+              <a class="text-link" href="https://lnkd.in/dJU_y32C" target="_blank" rel="noreferrer">View the project <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="story" data-category="community" data-gallery="assets/5/1701573414584.jpg|assets/5/1701573415168.jpg|assets/5/1701573414805.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from two-day OSM training">
+              <img src="assets/5/1701573414584.jpg" alt="Niruta presenting an online OpenStreetMap training session" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 3</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>November 2023</time><span>Trainer · OpenStreetMap</span></div>
+              <h3>Two days from OSM fundamentals to web maps</h3>
+              <p>Trained participants across the open mapping workflow, including OpenStreetMap, JOSM, Overpass Turbo, and uMap, with community partners across Nepal and the Asia-Pacific region.</p>
+            </div>
+          </article>
+
+          <article class="story" data-category="community" data-gallery="assets/4/1700977833184.jpg|assets/4/1700977833180.jpg|assets/4/1700977832978.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from school map literacy session">
+              <img src="assets/4/1700977833184.jpg" alt="Niruta teaching map literacy to secondary school students" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 3</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>November 2023</time><span>Education · Map literacy</span></div>
+              <h3>Maps as a new language for young minds</h3>
+              <p>Introduced Grade 9 and 10 students at Bal Vidhya Mandir Secondary School to how maps are made, read, and used to understand the world around them.</p>
+            </div>
+          </article>
+
+          <article class="story" data-category="community" data-gallery="assets/3/1696750833322.jpg|assets/3/1696750832513.jpg|assets/3/1696750837314.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from University Scholar Conference">
+              <img src="assets/3/1696750833322.jpg" alt="Niruta serving as rapporteur at the University Scholar Conference" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 3</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>October 2023</time><span>Rapporteur · Conference</span></div>
+              <h3>Capturing ideas at the University Scholar Conference</h3>
+              <p>Served as rapporteur during two days of engineering, technology, and innovation discussions hosted by AMES at Kathmandu University.</p>
+            </div>
+          </article>
+
+          <article class="story story-compact" data-category="learning" data-gallery="assets/2/1690114572085.jpg">
+            <button class="story-media certificate-media" type="button" data-open-gallery aria-label="Open SERVIR training certificate">
+              <img src="assets/2/1690114572085.jpg" alt="SERVIR Empowering Women in Geospatial Information Technology certificate" loading="lazy">
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>June 2023</time><span>GIS · Remote sensing</span></div>
+              <h3>Empowering women in geospatial technology</h3>
+              <p>Completed four days of blended training in GIS, remote sensing, land-cover analysis, data visualization, and disaster preparedness with SERVIR, ICIMOD, NASA, and USAID.</p>
+            </div>
+          </article>
+
+          <article class="story story-wide" data-category="project" data-gallery="assets/first hackathon/1686980960637.jpg|assets/first hackathon/1686980958893.jpg|assets/first hackathon/1686980958468.jpg|assets/first hackathon/1686980959532.jpg|assets/first hackathon/1686980953777.jpg">
+            <button class="story-media" type="button" data-open-gallery aria-label="Open photos from first field mapping hackathon">
+              <img src="assets/first hackathon/1686980960637.jpg" alt="Niruta receiving the runner-up award at her first hackathon" loading="lazy">
+              <span class="photo-count"><i data-lucide="images" aria-hidden="true"></i> 5</span>
+            </button>
+            <div class="story-copy">
+              <div class="story-meta"><time>May 2023</time><span>First hackathon · Runner-up</span></div>
+              <h3>Where competitive mapping began</h3>
+              <p>My first hackathon ended with Team Thoplo securing first runner-up for a field-mapping task-splitting algorithm. Two demanding days with NAXA, Kathmandu Living Labs, NGES, and HOT turned hard work into an early lesson in collaboration and geospatial problem-solving.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills-section band" aria-labelledby="skills-title">
+        <div class="section-label"><span>05</span><p>Toolbox</p></div>
+        <div>
+          <h2 id="skills-title">From point clouds to production databases.</h2>
+          <div class="skill-groups">
+            <div><h3>Spatial</h3><p>QGIS · OpenStreetMap · Remote sensing · Google Earth Engine · Cartography · Spatial analysis</p></div>
+            <div><h3>Field</h3><p>UAV operations · Photogrammetry · LiDAR · Surveying · Mapillary · Data quality</p></div>
+            <div><h3>Build</h3><p>Python · Django · JavaScript · PostgreSQL/PostGIS · Leaflet · Backend and database design</p></div>
           </div>
         </div>
       </section>
 
       <section id="contact" class="contact-section" aria-labelledby="contact-title">
-        <div>
-          <p class="section-kicker">Stay In Touch</p>
-          <h2 id="contact-title">Let's map something meaningful.</h2>
-        </div>
-        <div class="contact-links">
-          <a href="mailto:nirutaneupane055@gmail.com">nirutaneupane055@gmail.com</a>
-          <a href="tel:+9779847749125">+977-9847749125</a>
-          <a href="https://www.linkedin.com/in/niruta-neupane-b6ab4a24b/" target="_blank" rel="noreferrer">LinkedIn</a>
-        </div>
+        <p class="eyebrow">Let’s work together</p>
+        <h2 id="contact-title">Have a place, dataset, or mapping community that needs momentum?</h2>
+        <a class="contact-email" href="mailto:nirrworks@gmail.com">nirrworks@gmail.com <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        <footer>
+          <p>Niruta Neupane · Nepal</p>
+          <div>
+            <a href="https://www.linkedin.com/in/niruta-neupane-b6ab4a24b/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/NirrWorks" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="#home">Back to top</a>
+          </div>
+        </footer>
       </section>
     </main>
 
-    <script src="script.js"></script>
+    <dialog class="gallery-dialog" data-gallery-dialog aria-labelledby="gallery-title">
+      <div class="gallery-shell">
+        <div class="gallery-toolbar">
+          <p id="gallery-title" data-gallery-title>Project gallery</p>
+          <span data-gallery-counter></span>
+          <button type="button" data-gallery-close aria-label="Close gallery"><i data-lucide="x" aria-hidden="true"></i></button>
+        </div>
+        <div class="gallery-stage">
+          <button type="button" data-gallery-prev aria-label="Previous photo"><i data-lucide="chevron-left" aria-hidden="true"></i></button>
+          <img alt="" data-gallery-image>
+          <button type="button" data-gallery-next aria-label="Next photo"><i data-lucide="chevron-right" aria-hidden="true"></i></button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="script.js" defer></script>
   </body>
 </html>
